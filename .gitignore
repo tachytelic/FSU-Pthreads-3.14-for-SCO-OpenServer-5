@@ -1,0 +1,24 @@
+# Unpacked upstream source and build trees, both regenerable
+threads/
+pthreads-3.14*/
+*.tar.gz
+
+# Compiled test programmes
+t1-correctness
+t2-preemption
+t3-blocking-read
+t4-ratified-api
+t5-vector-io
+t6-socket-threads
+t7-fd-wake-under-load
+t8-select-poll
+t9-thread-stack
+t10-pipe-read
+socksys-probe
+*.o
+*.a
+
+# Editor / OS
+*.swp
+*~
+.DS_Store
